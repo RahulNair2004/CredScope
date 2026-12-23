@@ -1,0 +1,71 @@
+{
+    "model_name": "XGB_Weighted_Sigmoid_Calibrated",
+    "threshold": 0.26,
+    "raw_features": [
+        "RevolvingUtilizationOfUnsecuredLines",
+        "age",
+        "NumberOfTime30-59DaysPastDueNotWorse",
+        "DebtRatio",
+        "MonthlyIncome",
+        "NumberOfOpenCreditLinesAndLoans",
+        "NumberOfTimes90DaysLate",
+        "NumberRealEstateLoansOrLines",
+        "NumberOfTime60-89DaysPastDueNotWorse",
+        "NumberOfDependents"
+    ],
+    "engineered_features": [
+        "RevolvingUtilizationOfUnsecuredLines",
+        "age",
+        "NumberOfTime30-59DaysPastDueNotWorse",
+        "DebtRatio",
+        "MonthlyIncome",
+        "NumberOfOpenCreditLinesAndLoans",
+        "NumberOfTimes90DaysLate",
+        "NumberRealEstateLoansOrLines",
+        "NumberOfTime60-89DaysPastDueNotWorse",
+        "NumberOfDependents",
+        "PastDueSentinelFlag",
+        "IncomeMissing",
+        "ZeroIncome",
+        "DependentsMissing",
+        "TotalPastDueCount",
+        "HasPastDelinquency",
+        "SevereDelinquency",
+        "age_group",
+        "EstimatedMonthlyDebt",
+        "IncomePerDependent"
+    ],
+    "num_columns": [
+        "RevolvingUtilizationOfUnsecuredLines",
+        "age",
+        "NumberOfTime30-59DaysPastDueNotWorse",
+        "DebtRatio",
+        "MonthlyIncome",
+        "NumberOfOpenCreditLinesAndLoans",
+        "NumberOfTimes90DaysLate",
+        "NumberRealEstateLoansOrLines",
+        "NumberOfTime60-89DaysPastDueNotWorse",
+        "NumberOfDependents",
+        "PastDueSentinelFlag",
+        "IncomeMissing",
+        "ZeroIncome",
+        "DependentsMissing",
+        "TotalPastDueCount",
+        "HasPastDelinquency",
+        "SevereDelinquency",
+        "EstimatedMonthlyDebt",
+        "IncomePerDependent"
+    ],
+    "cat_columns": [
+        "age_group"
+    ],
+    "metrics": {
+        "calibrated_threshold": 0.26,
+        "test_roc_auc": 0.8696,
+        "test_pr_auc": 0.4045,
+        "test_brier_score": 0.0493,
+        "test_precision": 0.4037,
+        "test_recall": 0.5037,
+        "test_f1": 0.4482
+    }
+}
